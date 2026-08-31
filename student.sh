@@ -1,26 +1,9 @@
- # cat>student.txt
+# Initialize a new local Git repository
+git init
 
-name: prem
+# Add all your text files to the staging area
+git add student.txt marks.txt report.txt
 
-department: information technology gender:male
-
- # cat student.txt
-
-name: prem
-
-department: information technology
-
-gender:male
- # cat>marks.txt
-
-unix:95
-
-rdbms:90
-
-se:80
-
-# cat student.txt marks.txt>report.txt
-
-"# cat report.txt
-
+# Commit the files with a descriptive message
+git commit -m "Initial commit: Added student, marks, and report text files"
 
