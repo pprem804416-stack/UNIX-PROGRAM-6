@@ -1,5 +1,4 @@
-# Initialize a new local Git repository
-git init
+
 
 # Add all your text files to the staging area
 git add student.txt marks.txt report.txt
